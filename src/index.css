@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+.bg-star-night {
+    background-color: #08001a;
+   
+    background-image:
+        radial-gradient(1px 1px at 12% 22%, rgba(255,255,255,0.95), transparent),
+        radial-gradient(0.9px 0.9px at 45% 15%, rgba(173,216,255,0.9), transparent),
+        radial-gradient(1.1px 1.1px at 78% 35%, rgba(255,250,200,0.9), transparent),
+        radial-gradient(0.7px 0.7px at 25% 60%, rgba(255,255,255,0.8), transparent),
+        radial-gradient(0.8px 0.8px at 90% 20%, rgba(135,206,250,0.85), transparent),
+        radial-gradient(0.9px 0.9px at 35% 85%, rgba(255,240,180,0.85), transparent),
+        radial-gradient(1px 1px at 65% 10%, rgba(255,215,150,0.8), transparent),
+        radial-gradient(0.6px 0.6px at 5% 50%, rgba(240,248,255,0.75), transparent),
+        radial-gradient(1px 1px at 80% 70%, rgba(100,180,255,0.8), transparent),
+        radial-gradient(0.8px 0.8px at 55% 40%, rgba(255,230,150,0.75), transparent),
+        radial-gradient(0.5px 0.5px at 10% 90%, rgba(255,255,255,0.7), transparent),
+        radial-gradient(0.7px 0.7px at 70% 25%, rgba(176,224,255,0.85), transparent),
+        radial-gradient(1px 1px at 40% 5%, rgba(255,250,200,0.8), transparent),
+        radial-gradient(0.9px 0.9px at 95% 80%, rgba(255,255,255,0.85), transparent),
+        radial-gradient(0.7px 0.7px at 20% 70%, rgba(135,206,250,0.8), transparent),
+        radial-gradient(1px 1px at 60% 30%, rgba(255,240,180,0.9), transparent),
+        radial-gradient(0.8px 0.8px at 85% 60%, rgba(255,200,120,0.75), transparent),
+        radial-gradient(0.6px 0.6px at 30% 10%, rgba(230,240,255,0.7), transparent),
+        radial-gradient(1.2px 1.2px at 50% 95%, rgba(255,255,255,0.9), transparent),
+        radial-gradient(0.9px 0.9px at 15% 40%, rgba(173,216,255,0.85), transparent),
+        radial-gradient(1px 1px at 75% 50%, rgba(255,230,150,0.85), transparent),
+        radial-gradient(0.7px 0.7px at 5% 20%, rgba(255,255,255,0.75), transparent),
+        radial-gradient(0.8px 0.8px at 90% 75%, rgba(100,180,255,0.75), transparent),
+        radial-gradient(0.9px 0.9px at 45% 35%, rgba(255,250,200,0.85), transparent),
+        radial-gradient(0.7px 0.7px at 65% 85%, rgba(255,215,150,0.8), transparent),
+        radial-gradient(0.5px 0.5px at 25% 5%, rgba(240,248,255,0.8), transparent),
+        radial-gradient(1px 1px at 80% 15%, rgba(176,224,255,0.9), transparent),
+        radial-gradient(0.8px 0.8px at 35% 90%, rgba(255,240,180,0.75), transparent),
+        radial-gradient(0.9px 0.9px at 70% 40%, rgba(255,200,120,0.8), transparent),
+        radial-gradient(0.6px 0.6px at 10% 60%, rgba(255,255,255,0.85), transparent),
+        radial-gradient(1px 1px at 95% 30%, rgba(135,206,250,0.9), transparent),
+        radial-gradient(1.1px 1.1px at 55% 20%, rgba(255,230,150,0.9), transparent),
+        radial-gradient(0.5px 0.5px at 20% 80%, rgba(255,255,255,0.7), transparent),
+        radial-gradient(0.9px 0.9px at 85% 5%, rgba(100,180,255,0.85), transparent),
+        radial-gradient(0.8px 0.8px at 40% 70%, rgba(255,250,200,0.8), transparent),
+        radial-gradient(0.7px 0.7px at 60% 90%, rgba(255,215,150,0.75), transparent),
+        radial-gradient(1px 1px at 5% 35%, rgba(230,240,255,0.85), transparent),
+        radial-gradient(0.7px 0.7px at 75% 65%, rgba(173,216,255,0.8), transparent),
+        radial-gradient(1px 1px at 30% 25%, rgba(255,240,180,0.9), transparent),
+        radial-gradient(0.6px 0.6px at 90% 50%, rgba(255,200,120,0.7), transparent),
+        radial-gradient(1.2px 1.2px at 15% 10%, rgba(255,255,255,0.95), transparent),
+        radial-gradient(0.9px 0.9px at 50% 55%, rgba(135,206,250,0.85), transparent),
+        radial-gradient(1px 1px at 85% 85%, rgba(255,230,150,0.85), transparent),
+        radial-gradient(0.7px 0.7px at 25% 45%, rgba(255,255,255,0.8), transparent),
+        radial-gradient(0.8px 0.8px at 70% 75%, rgba(100,180,255,0.8), transparent),
+        radial-gradient(1px 1px at 40% 20%, rgba(255,250,200,0.9), transparent),
+        radial-gradient(0.9px 0.9px at 95% 60%, rgba(255,215,150,0.85), transparent),
+        radial-gradient(0.6px 0.6px at 10% 75%, rgba(240,248,255,0.75), transparent),
+        radial-gradient(1px 1px at 60% 10%, rgba(176,224,255,0.9), transparent),
+        radial-gradient(0.8px 0.8px at 80% 90%, rgba(255,240,180,0.8), transparent);
+        background-repeat: no-repeat;
+}
+
+
