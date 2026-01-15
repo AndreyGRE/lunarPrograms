@@ -1,6 +1,7 @@
 import "./App.css";
 import SerchPanel from "./components/SerchPanel";
 import ContactPanel from "./components/ContactPanel";
+import ModalWindowInfo from "./components/ModalWindowInfo";
 
 function App() {
   
@@ -11,9 +12,10 @@ function App() {
 					<div className="text-5xl text-gray-100">Contact List on JS</div>
 					<a className="text-4xl text-gray-300">GitHub Repository link</a>
 				</div>
-				<div>
+				<div className="flex flex-col gap-10">
 					<SerchPanel />
 					<ContactPanel />
+					<ModalWindowInfo />
 				</div>
 			</div>
         </>
